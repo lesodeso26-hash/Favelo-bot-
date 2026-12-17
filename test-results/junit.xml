@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="86" failures="0" errors="0" time="0.187554921">
+    <testsuite name="tests/phase0.test.ts" timestamp="2026-12-14T03:59:39.689Z" hostname="(none)" tests="8" failures="0" errors="0" skipped="0" time="0.004897398">
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; runtime configuration enforces PAPER_ONLY and disables live trading" time="0.001465701">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; order execution unconditionally rejects LIVE orders and respects emergency STOP" time="0.000305955">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; wallet security rejects 12-word seed phrases and accepts valid public Solana addresses" time="0.000474026">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; signal deduplicator blocks duplicate events and tracks restart recovery slot" time="0.000602569">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; risk management enforces max open positions, position size, and scam filters" time="0.000322166">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; token risk assessment flags active mint/freeze authorities as High risk" time="0.000161397">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; position management calculates unrealized P/L and closes paper positions" time="0.000267264">
+        </testcase>
+        <testcase classname="tests/phase0.test.ts" name="Favelo Bot — Phase 0 Safety &amp; Core Module Tests &gt; copy-trading orchestrator processes a valid paper signal once and ignores replays" time="0.000263848">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase1.test.ts" timestamp="2026-12-14T03:59:39.704Z" hostname="(none)" tests="7" failures="0" errors="0" skipped="0" time="0.022808549">
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; Supabase connection handling: missing credentials &amp; service_role key rejection" time="0.019326029">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; Database health check reports connected and outage states cleanly" time="0.000403405">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; Database read/write operations &amp; risk setting persistence with validation" time="0.000532283">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; Paper position persistence (open &amp; close) enforces PAPER mode and STOP guard" time="0.000350497">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; Duplicate event protection handles PostgreSQL 23505 idempotently" time="0.000367313">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; RLS access assumptions &amp; database outage error handling" time="0.000288254">
+        </testcase>
+        <testcase classname="tests/phase1.test.ts" name="Favelo Bot — Phase 1 Supabase Integration &amp; Persistence Tests &gt; STOP persistence and unconditional LIVE trading rejection" time="0.000286985">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase2.test.ts" timestamp="2026-12-14T03:59:39.708Z" hostname="(none)" tests="8" failures="0" errors="0" skipped="0" time="0.021856723">
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Trader discovery prevents duplicate traders, duplicate wallets, and seed phrases" time="0.001883396">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Watchlist tracks verified vs. unverified associations and enforces 50-trader cap" time="0.000280059">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Pump.fun adapter rejects browser runtime, missing credentials, and invalid schemas" time="0.000716377">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Pump.fun adapter handles HTTP 429 Retry-After backoff, 401/403/404, and 5xx outages" time="0.016118993">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; FOMO adapter stays explicitly unverified and never fabricates signals" time="0.00024791">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Performance analytics separates realized vs. unrealized PnL and marks missing data unavailable" time="0.000445686">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Scoring &amp; ranking prevents tiny-sample traders from outranking consistent traders" time="0.00055678">
+        </testcase>
+        <testcase classname="tests/phase2.test.ts" name="Favelo Bot — Phase 2 Trader Discovery, Analytics &amp; Adapters Tests &gt; Database repository persists Phase 2 trader discovery, verification, and scores" time="0.000571282">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase3.test.ts" timestamp="2026-12-14T03:59:39.710Z" hostname="(none)" tests="9" failures="0" errors="0" skipped="0" time="0.029300372">
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Pump.fun Official v1 API Adapter &gt; never claims available before a real authenticated request succeeds and parses X-RateLimit + caching" time="0.017396256">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Pump.fun Official v1 API Adapter &gt; supports official POST /users/batch and paginated /user-trades/{id}" time="0.001308989">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Solana RPC Adapter &amp; Conservative Transaction Classification &gt; blocks non-read-only Solana RPC methods (zero transaction execution)" time="0.000378917">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Solana RPC Adapter &amp; Conservative Transaction Classification &gt; handles Solana RPC HTTP 429 Retry-After and provider outages safely" time="0.000550591">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Solana RPC Adapter &amp; Conservative Transaction Classification &gt; classifies BUY, SELL, PARTIAL_SELL, and UNKNOWN conservatively with finality confidence" time="0.001089216">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Solana RPC Adapter &amp; Conservative Transaction Classification &gt; reconciles cross-source events by signature, prefers on-chain deltas, and records discrepancies" time="0.000423754">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Backfill Pagination, Duplicate Prevention, Checkpoint Recovery &amp; Persistence &gt; prevents duplicate signatures, paginates historical backfill, and recovers from checkpoints" time="0.001879159">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Backfill Pagination, Duplicate Prevention, Checkpoint Recovery &amp; Persistence &gt; persists checkpoints via repository, audits migration 0006, and enforces PAPER_ONLY" time="0.003706982">
+        </testcase>
+        <testcase classname="tests/phase3.test.ts" name="Phase 3 — Backfill Pagination, Duplicate Prevention, Checkpoint Recovery &amp; Persistence &gt; allows different tracked wallets to record the same txSignature while blocking same-wallet duplicates" time="0.001447518">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase4.test.ts" timestamp="2026-12-14T03:59:39.713Z" hostname="(none)" tests="6" failures="0" errors="0" skipped="0" time="0.022535018">
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — Pump.fun Adapter Health, Timeouts, Rate Limits &amp; Outages &gt; reports NOT_CONFIGURED when key missing and blocks browser runtime keys" time="0.001577613">
+        </testcase>
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — Pump.fun Adapter Health, Timeouts, Rate Limits &amp; Outages &gt; checkHealth transitions to CONNECTED on valid response and ERROR on invalid schema, 429, timeout, or 503 outage" time="0.016602105">
+        </testcase>
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — FOMO Read-Only Adapter &amp; Wallet Mapping Verification &gt; stays DISABLED by default, reports NOT_CONFIGURED if enabled without credentials, and blocks browser keys" time="0.000843957">
+        </testcase>
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — FOMO Read-Only Adapter &amp; Wallet Mapping Verification &gt; never assumes a FOMO handle identifies a Solana wallet and handles valid/invalid/429/outage responses" time="0.001216587">
+        </testcase>
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — Provider Status Monitoring &amp; Verified Multi-Wallet Persistence &gt; displays CONNECTED / NOT CONFIGURED / DISABLED / ERROR with last sync time and enforces PAPER_ONLY" time="0.000444133">
+        </testcase>
+        <testcase classname="tests/phase4.test.ts" name="Phase 4 — Provider Status Monitoring &amp; Verified Multi-Wallet Persistence &gt; persists verified multi-wallet events via FaveloDatabaseRepository, blocks duplicates, and skips UNKNOWN" time="0.000610413">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase5.test.ts" timestamp="2026-12-14T03:59:39.714Z" hostname="(none)" tests="8" failures="0" errors="0" skipped="0" time="0.01349276">
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — Strict PAPER-ONLY Safety Locks &gt; liveTradingEnabled and autoTradingEnabled remain hard-locked false and LIVE orders are rejected" time="0.001332201">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — BUY, PARTIAL_SELL, SELL &amp; Realistic Paper Execution &gt; executes simulated BUY, PARTIAL_SELL (50%), and full SELL with slippage, fees, and realized PnL" time="0.002162409">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — BUY, PARTIAL_SELL, SELL &amp; Realistic Paper Execution &gt; strictly rejects UNKNOWN, unfinalized, low-confidence, unverified, and unmonitored events" time="0.000335277">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — Duplicate Protection, Liquidity, Slippage, Risk &amp; Averaging Down &gt; enforces max one copy action per tx per monitored wallet while allowing two distinct wallets in same tx" time="0.005232892">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — Duplicate Protection, Liquidity, Slippage, Risk &amp; Averaging Down &gt; rejects insufficient liquidity, excessive slippage, automatic averaging down, max exposure per trader, and daily loss limit" time="0.000852048">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — STOP Control, Emergency Paper Exit, Provider Outages &amp; Server Restart Recovery &gt; STOP halts new buys while keeping existing positions visible/managed; separate Emergency Paper Exit closes all when enabled" time="0.000543534">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — STOP Control, Emergency Paper Exit, Provider Outages &amp; Server Restart Recovery &gt; pauses new paper BUY entries during provider outages and resumes once providers recover" time="0.000311348">
+        </testcase>
+        <testcase classname="tests/phase5.test.ts" name="Phase 5 — STOP Control, Emergency Paper Exit, Provider Outages &amp; Server Restart Recovery &gt; persists positions &amp; idempotency keys to Supabase, recovers cleanly after server restart with zero duplicates, and never silently clears STOP" time="0.001528389">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase6.test.ts" timestamp="2026-12-14T03:59:39.716Z" hostname="(none)" tests="8" failures="0" errors="0" skipped="0" time="0.01423913">
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 1. Safety invariants remain strictly PAPER_ONLY and €0/month in Phase 6" time="0.00158739">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 2. Exponential-backoff retry handles temporary RPC timeouts and bounds delays" time="0.000841307">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 3. Circuit breaker trips OPEN on provider outage, transitions to HALF_OPEN, and recovers" time="0.000322792">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 4. ReliabilityMonitor pauses new paper entries on critical RPC/DB outage and resolves on recovery" time="0.00079079">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 5. Recovery after downtime detects missed cycles, prevents duplicate copy trades, and preserves STOP" time="0.001570073">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 6. Paper-trading analytics accurately computes PnL, win rate, profit factor, drawdown, hold time, and N/A states" time="0.006425601">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 7. Trader analytics strictly separates Original Wallet History from Simulated Copy Performance" time="0.000840815">
+        </testcase>
+        <testcase classname="tests/phase6.test.ts" name="Phase 6: Safety Locks, Reliability, Recovery, Analytics &amp; Notifications &gt; 8. NotificationCenter supports all 8 internal alert categories with cooldown deduplication &amp; read state" time="0.000718706">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase7.test.ts" timestamp="2026-12-14T03:59:39.718Z" hostname="(none)" tests="10" failures="0" errors="0" skipped="0" time="0.017600947">
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 1. Safety locks remain strictly PAPER_ONLY and €0/month in Phase 7" time="0.001541429">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 2. Insufficient historical data is explicitly flagged and never treated as zero profit or loss" time="0.00127963">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 3. Incomplete wallet history, stale sync, and missing liquidity data produce explicit warnings" time="0.005721723">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 4. Small sample sizes receive an explicit penalty compared to high-confidence sample sizes" time="0.001066868">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 5. Score strictly separates Original Wallet Performance from Simulated Copy Performance and tracks ranking updates" time="0.000799851">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 6. Performance deterioration detector ignores a single losing trade but flags sustained deterioration" time="0.000809428">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 7. Per-trader copy defaults OFF, supports pause/manual resume, and global risk limits ALWAYS override individual settings" time="0.001913348">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 8. Paper allocation optimizer separates suggested vs actual allocation and respects global/individual caps &amp; overlap" time="0.001468904">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 9. Chronological strategy validation enforces train/test split, realistic fees/slippage, and zero look-ahead bias" time="0.00086191">
+        </testcase>
+        <testcase classname="tests/phase7.test.ts" name="Phase 7: Intelligent Trader Selection &amp; Copy Optimization &gt; 10. Phase 7 database persistence &amp; recovery works end-to-end via FaveloDatabaseRepository" time="0.001055268">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/phase8.test.ts" timestamp="2026-12-14T03:59:39.721Z" hostname="(none)" tests="10" failures="0" errors="0" skipped="0" time="0.016771919">
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 1. Security locks remain strictly PAPER_ONLY and €0/month in Phase 8" time="0.001564394">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 2. E2E flow: Valid BUY -&gt; PARTIAL_SELL (50%) -&gt; Full SELL with remaining position math &amp; full 9-stage traces" time="0.003376416">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 3. Rejects unverified wallet, UNKNOWN event, invalid token mint, missing liquidity, and invalid/divergent price" time="0.000478404">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 4. Token intelligence uses conservative rules and never claims a token is guaranteed safe" time="0.000351754">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 5. Rejects insufficient trader confidence, copy disabled, global STOP, and global risk limit exceeded" time="0.000828344">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 6. Duplicate transaction skipped, while distinct monitored wallets on the SAME txSignature stay independent" time="0.00529099">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 7. Handles RPC outage, Database outage, restart during processing, and recovery without duplicate positions" time="0.001425158">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 8. Non-overlapping per-wallet sync guard &amp; stale/incomplete history coverage diagnostics" time="0.000450115">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 9. Paper-trading reconciliation detects inconsistencies without silently mutating historical records" time="0.001235306">
+        </testcase>
+        <testcase classname="tests/phase8.test.ts" name="Phase 8: End-to-End Integration, Data Integrity &amp; Paper-Trading Readiness &gt; 10. Phase 8 database repository persistence works for traces, reconciliation reports, and sync snapshots" time="0.000668913">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/supabase-connection.test.ts" timestamp="2026-12-14T03:59:39.723Z" hostname="(none)" tests="12" failures="0" errors="0" skipped="0" time="0.024052105">
+        <testcase classname="tests/supabase-connection.test.ts" name="Worker Supabase Config &amp; Security Guards &gt; exposes valid public URL and anon key from Worker env" time="0.001402633">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Worker Supabase Config &amp; Security Guards &gt; strips accidentally pasted assignment prefixes and paste artifacts" time="0.000189214">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Worker Supabase Config &amp; Security Guards &gt; blocks service_role JWT and sb_secret_ keys in Worker env" time="0.000230702">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Worker Supabase Config &amp; Security Guards &gt; resolves public Supabase config from /api/supabase-config fallback" time="0.015071709">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; reports connected when both core (0001-0003) and phase2 (0004) tables exist" time="0.00086981">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; reports Sign-in Required (never outage) when session is missing or expired" time="0.000169474">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; reports Sign-in Required when 42501 error hint indicates anon role" time="0.000225877">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; identifies missing authenticated table GRANTs and points to migration 0005" time="0.000190362">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; detects missing migration 0004 (trader_scores)" time="0.000199171">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Database Health &amp; 4 SQL Migrations Verification &gt; blocks service_role key in createSafeSupabaseClient" time="0.000248947">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Paper-Trading Save &amp; Read Roundtrip (PAPER TRADING ONLY) &gt; persists and reads back paper positions and risk settings via FaveloDatabaseRepository" time="0.000827382">
+        </testcase>
+        <testcase classname="tests/supabase-connection.test.ts" name="Paper-Trading Save &amp; Read Roundtrip (PAPER TRADING ONLY) &gt; verifies migration 0005 security invariants (least-privilege authenticated, anon revoked, no RLS bypass)" time="0.003223203">
+        </testcase>
+    </testsuite>
+</testsuites>

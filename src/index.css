@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --fb-bg-deep: #060c1a;
+    --fb-bg-panel: #0b162c;
+    --fb-bg-panel-elevated: #0f1d38;
+    --fb-border: rgba(56, 189, 248, 0.16);
+    --fb-border-strong: rgba(34, 211, 238, 0.34);
+    --fb-cyan: #22d3ee;
+    --fb-teal: #14b8a6;
+    --fb-green: #22c55e;
+    --fb-red: #ef4444;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: var(--fb-bg-deep);
+    background-image:
+      radial-gradient(ellipse 65% 45% at 15% 0%, rgba(20, 184, 166, 0.14), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 85% 5%, rgba(56, 189, 248, 0.1), transparent 65%),
+      linear-gradient(180deg, #071022 0%, #050a16 100%);
+    min-height: 100vh;
+    color: #e2e8f0;
+  }
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.favelo-card {
+  background: linear-gradient(180deg, rgba(13, 25, 49, 0.92) 0%, rgba(9, 18, 36, 0.94) 100%);
+  border: 1px solid var(--fb-border);
+  box-shadow:
+    0 12px 32px -12px rgba(2, 6, 23, 0.7),
+    inset 0 1px 0 rgba(125, 211, 252, 0.08);
+}
+
+.favelo-card-glow {
+  box-shadow:
+    0 12px 32px -12px rgba(2, 6, 23, 0.75),
+    0 0 24px -10px rgba(34, 211, 238, 0.22),
+    inset 0 1px 0 rgba(125, 211, 252, 0.12);
+}
+
+/* Custom range slider matching reference cyan/teal track */
+input[type="range"].favelo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(30, 58, 95, 0.85);
+  outline: none;
+}
+
+input[type="range"].favelo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #2dd4bf;
+  border: 2px solid #ecfeff;
+  box-shadow: 0 0 10px rgba(45, 212, 191, 0.65);
+  cursor: pointer;
+}
+
+input[type="range"].favelo-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #2dd4bf;
+  border: 2px solid #ecfeff;
+  box-shadow: 0 0 10px rgba(45, 212, 191, 0.65);
+  cursor: pointer;
+}
+
+/* Subtle custom scrollbars for dark navy theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(6, 12, 26, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.4);
+}
